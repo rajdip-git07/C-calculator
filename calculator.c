@@ -2,7 +2,7 @@
 
 int main()
 {
-    int add, sub, multipli, divide, a, b;
+    int addition, substraction, multiplication, division, a, b;
     char operator;
     printf("Enter the operator:");
     scanf("%c", &operator);
@@ -11,20 +11,20 @@ int main()
     switch (operator)
     {
     case '+':
-        add = a + b;
-        printf("The addition of a and b is %d", add);
+        addition = a + b;
+        printf("The addition of a and b is %d", addition);
         break;
     case '-':
-        sub = a - b;
-        printf("The subtraction of a and b is %d", sub);
+        substraction = a - b;
+        printf("The subtraction of a and b is %d", substraction);
         break;
     case '*':
-        multipli = a * b;
-        printf("The multipli of a and b is %d", multipli);
+        multiplication = a * b;
+        printf("The multiplication of a and b is %d", multiplication);
         break;
     case '/':
-        divide = a / b;
-        printf("The division of a and b is %d", divide);
+        division = a / b;
+        printf("The division of a and b is %d", division);
         break;
     default:
         printf("Not found");
